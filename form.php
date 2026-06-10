@@ -21,12 +21,11 @@
             <button>Submit</button>
         </div>
     </form>
-    <?php # membuka tag PHP
-    
+    <?php
+
     $nama = @$_GET['nama'];
     $alamat = @$_GET['alamat'];
 
-    # di sini nanti kita akan tampilkan variabel $nama dan $alamat
     if ($nama) {
         echo "<strong>Nama:</strong> {$nama} <br>";
     }
@@ -35,7 +34,6 @@
         echo "<strong>Alamat:</strong> {$alamat} <br>";
     }
 
-    # jangan lupa tutup tag PHP
     ?>
 
 </body>
